@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="My Budget" />
+  <title>Paris Budget & Capital Builder</title>
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect width='180' height='180' fill='%237C3AED'/><text x='90' y='125' font-family='-apple-system,sans-serif' font-size='108' font-weight='700' fill='%23FFFFFF' text-anchor='middle'>P</text></svg>">
+  <style>
+    :root {
+      --bg: #eef2f7;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #64748b;
+      --navy: #0b1324;
+      --navy-panel: #162038;
+      --blue: #1d4ed8;
+      --purple: #7c3aed;
+      --green: #059669;
+      --green-soft: #ecfdf5;
+      --amber: #d97706;
+      --amber-soft: #fffbeb;
+      --red: #dc2626;
+      --red-soft: #fef2f2;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      padding: env(safe-area-inset-top) 12px calc(32px + env(safe-area-inset-bottom));
+    }
+    .app { max-width: 480px; margin: 0 auto; }
+
+    /* Top Dark Cockpit */
+    .cockpit {
+      background: linear-gradient(160deg, #0b1324 0%, #131e38 100%);
+      color: #fff;
+      border-radius: 22px;
+      padding: 16px;
+      margin-top: 8px;
+      box-shadow
